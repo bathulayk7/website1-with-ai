@@ -1,0 +1,14 @@
+{
+  "name": "Guardian Safety",
+  "description": "An authoritative and reassuring personal safety application featuring SOS alerts, live operator support, resource mapping, and trusted contact management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Emergency Services",
+    "Real-time Tracking",
+    "Video Communication"
+  ]
+}
